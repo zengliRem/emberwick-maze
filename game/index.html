@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwick Maze — carry the lantern out</title>
+<style>
+  html, body { margin:0; padding:0; background:#07100f; height:100%; display:flex; align-items:center; justify-content:center; font-family:"Segoe UI", system-ui, sans-serif; }
+  #wrap { width:min(1280px, 100vw); }
+  canvas { display:block; width:100%; height:auto; background:#07100f; cursor:crosshair; }
+  #help { color:#9db8a8; font-size:12px; text-align:center; padding:8px 12px 0; }
+  #help b { color:#ffd98a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>EMBERWICK MAZE</b> — gather every ember key, open the Dawn Gate, and climb out through three depths.
+  WASD / arrows walk · Shift sprint · click explored floor to pathfind · C or right-click chalk mark · P pause · R restart · M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
